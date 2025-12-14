@@ -2,17 +2,11 @@ import asyncio
 import os
 import base64
 import tempfile
-from pathlib import Path
 
 from aiogram import Bot, Dispatcher, Router, F
 from aiogram.types import Message
 from aiogram.filters import CommandStart
-from dotenv import load_dotenv
 from openai import OpenAI
-
-# ================== Загрузка .env ==================
-env_path = Path(__file__).parent / ".env"
-load_dotenv(dotenv_path=env_path)
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
